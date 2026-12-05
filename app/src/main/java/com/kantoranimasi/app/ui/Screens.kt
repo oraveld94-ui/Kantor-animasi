@@ -144,6 +144,11 @@ fun HomeScreen(store: StudioStore, navController: NavController) {
             }
         }
 
+        Button(
+            onClick = { navController.navigate("kantor") },
+            modifier = Modifier.fillMaxWidth()
+        ) { Text("Lihat Kantor Lantai 2") }
+
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             OutlinedButton(onClick = { navController.navigate("posting") }) { Text("Jadwal Posting") }
             OutlinedButton(onClick = { navController.navigate("analitik") }) { Text("Analitik Penonton") }
