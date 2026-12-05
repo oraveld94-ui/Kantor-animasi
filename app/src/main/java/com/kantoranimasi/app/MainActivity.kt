@@ -29,6 +29,7 @@ import com.kantoranimasi.app.ui.EpisodesScreen
 import com.kantoranimasi.app.ui.FinanceScreen
 import com.kantoranimasi.app.ui.HomeScreen
 import com.kantoranimasi.app.ui.KantorAnimasiTheme
+import com.kantoranimasi.app.ui.KantorScreen
 import com.kantoranimasi.app.ui.PostingScreen
 import com.kantoranimasi.app.ui.ReportsScreen
 import com.kantoranimasi.app.ui.TasksScreen
@@ -74,6 +75,7 @@ class MainActivity : ComponentActivity() {
                         modifier = Modifier.padding(padding)
                     ) {
                         composable("beranda") { HomeScreen(store, navController) }
+                        composable("kantor") { KantorScreen(store, navController) }
                         composable("tugas") { TasksScreen(store) }
                         composable("episode") { EpisodesScreen() }
                         composable("laporan") { ReportsScreen(store) }
